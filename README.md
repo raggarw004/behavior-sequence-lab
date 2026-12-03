@@ -9,7 +9,9 @@ pinned: false
 
 # Behavior Sequence Lab
 
-A consent based temporal ML demo using a 2 layer bidirectional LSTM, attention pooling, and HMM style smoothing.
+A small demo that looks at patterns in mouse and keyboard activity over time. Recording starts when you begin a session.
+
+The model uses a bidirectional LSTM with two layers and attention pooling. Smoothing inspired by a hidden Markov model helps keep predictions steady between updates.
 
 ## Run locally
 
@@ -20,4 +22,4 @@ pip install -r requirements.txt
 uvicorn app:app --reload --port 7860
 ```
 
-The model trains automatically the first time. Its bundled training data is synthetic, so the labels are demonstration outputs not validated psychological or medical assessments.
+The bundled model was trained on synthetic data. If the model file is missing, the app trains a new one automatically when it starts. The labels are for demonstration only and are not validated psychological or medical assessments.
